@@ -1,0 +1,13 @@
+[project]
+name = "iot-home-backend"
+version = "0.1.0"
+description = "IoT Home Automation Backend - AWS Lambda functions and device simulator"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["lambda", "simulator"]
+pythonpath = ["lambda", "."]
+
+[tool.hypothesis]
+default = {max_examples = 100}
+ci = {max_examples = 200}
